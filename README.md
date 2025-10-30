@@ -1,5 +1,3 @@
-# NM-PROJECT
-
 ## **Title:** Calculating Family Expenses using ServiceNow
 
 ### **1. Introduction**
